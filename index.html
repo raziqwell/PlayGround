@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>BRI Tycoon — Game Simulasi</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="phone-shell">
+    <header class="topbar">
+      <button class="profile" id="profileBtn" aria-label="Profil"><span class="avatar">A</span><span><small>Halo,</small><strong>Andi</strong></span></button>
+      <div class="brand"><b>BRI</b><span>TYCOON</span></div>
+      <button class="bell" id="bellBtn" aria-label="Notifikasi">♟<i id="dot"></i></button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-head"><span>TABUNGAN UTAMA</span><button id="eyeBtn">◉</button></div>
+      <div class="balance"><b id="balance">Rp 1.250.000</b><small>ID •••• 4821</small></div>
+      <div class="hero-stats"><div><span>Level</span><strong id="level">12</strong></div><div><span>Prestasi</span><strong id="achievement">Gold</strong></div></div>
+      <div class="progress"><div id="xpBar"></div></div>
+    </section>
+
+    <nav class="actions">
+      <button id="workBtn"><span class="action-icon">⚡</span><b>Kerja</b></button>
+      <button id="shopBtn"><span class="action-icon">▦</span><b>Belanja</b></button>
+      <button id="bankBtn"><span class="action-icon">⇄</span><b>Transfer</b></button>
+      <button id="missionsBtn"><span class="action-icon">✦</span><b>Target</b></button>
+    </nav>
+
+    <section class="section-title"><div><small>AKTIVITAS</small><h2>Bisnismu</h2></div><button id="allBtn">Lihat semua</button></section>
+    <div class="businesses" id="businesses"></div>
+
+    <section class="section-title mission-title"><div><small>HARIAN</small><h2>Misi</h2></div><b id="missionCount">0/3</b></section>
+    <div class="missions" id="missions"></div>
+
+    <nav class="bottom-nav">
+      <button class="active" data-page="home"><span>⌂</span><b>Beranda</b></button>
+      <button data-page="wallet"><span>◫</span><b>Dompet</b></button>
+      <button class="center" id="quickBtn"><span>＋</span></button>
+      <button data-page="stats"><span>▥</span><b>Statistik</b></button>
+      <button data-page="settings"><span>⚙</span><b>Pengaturan</b></button>
+    </nav>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal" id="modal"><div class="sheet"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+  <script src="js/game.js"></script>
+</body>
+</html>
